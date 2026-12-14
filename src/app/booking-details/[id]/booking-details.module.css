@@ -1,0 +1,291 @@
+
+.page {
+    min-height: 100vh;
+    padding: 40px 20px 60px;
+    background: #f7fafa;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.backLink {
+    display: inline-block;
+    margin-bottom: 24px;
+    color: #087f8c;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.pageHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.pageHeader h1 {
+    margin: 0 0 7px;
+    color: #263238;
+    font-size: 28px;
+}
+
+.pageHeader p {
+    margin: 0;
+    color: #7b898e;
+    font-size: 14px;
+}
+
+.statusBadge {
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.confirmedStatus {
+    color: #087f8c;
+    background: #e8f5f4;
+}
+
+.completedStatus {
+    color: #16804a;
+    background: #e9f7ef;
+}
+
+.cancelledStatus {
+    color: #c0392b;
+    background: #fff0ee;
+}
+
+.card {
+    margin-bottom: 18px;
+    padding: 24px;
+    border: 1px solid #e5eeee;
+    border-radius: 12px;
+    background: #fff;
+}
+
+.bookingHeader {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.bookingHeader h2 {
+    margin: 6px 0 0;
+    color: #263238;
+    font-size: 19px;
+}
+
+.bookingDate {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    text-align: right;
+}
+
+.label {
+    display: block;
+    margin-bottom: 6px;
+    color: #87949a;
+    font-size: 12px;
+}
+
+.bookingDate strong {
+    color: #344054;
+    font-size: 14px;
+}
+
+.divider {
+    height: 1px;
+    margin: 22px 0;
+    background: #edf1f2;
+}
+
+.sectionTitle {
+    margin: 0 0 20px;
+    color: #263238;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.infoGrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.infoItem strong {
+    color: #344054;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+.testList {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.testItem {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 13px;
+    border: 1px solid #edf1f2;
+    border-radius: 9px;
+}
+
+.testIcon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    border-radius: 9px;
+    background: #eaf6f5;
+    font-size: 20px;
+}
+
+.testInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.testInfo strong {
+    color: #344054;
+    font-size: 14px;
+}
+
+.testInfo span {
+    color: #87949a;
+    font-size: 12px;
+}
+
+.addressBox {
+    display: flex;
+    gap: 14px;
+    padding: 16px;
+    border-radius: 9px;
+    background: #f7fafa;
+}
+
+.addressIcon {
+    font-size: 22px;
+}
+
+.addressBox strong {
+    color: #344054;
+    font-size: 14px;
+}
+
+.addressBox p {
+    margin: 7px 0 0;
+    color: #667085;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.paymentRows {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.paymentRows > div {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    color: #667085;
+    font-size: 14px;
+}
+
+.paymentRows strong {
+    color: #344054;
+    font-weight: 500;
+}
+
+.paymentRows .totalRow {
+    padding-top: 16px;
+    border-top: 1px solid #edf1f2;
+    color: #263238;
+    font-size: 15px;
+}
+
+.paymentRows .totalRow strong {
+    color: #087f8c;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.timelineItem {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+}
+
+.timelineDot {
+    width: 11px;
+    height: 11px;
+    margin-top: 4px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #087f8c;
+    box-shadow: 0 0 0 4px #e8f5f4;
+}
+
+.timelineItem strong {
+    color: #344054;
+    font-size: 14px;
+}
+
+.timelineItem p {
+    margin: 5px 0 0;
+    color: #87949a;
+    font-size: 12px;
+}
+
+@media (max-width: 640px) {
+    .page {
+        padding: 25px 14px 40px;
+    }
+
+    .pageHeader {
+        align-items: flex-start;
+    }
+
+    .pageHeader h1 {
+        font-size: 23px;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+    .infoGrid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .bookingHeader {
+        flex-direction: column;
+    }
+
+    .bookingDate {
+        text-align: left;
+    }
+}

@@ -1,0 +1,1144 @@
+.accountPage {
+  min-height: 70vh;
+  padding: 40px 24px 60px;
+  background: #f7fafb;
+}
+
+.accountContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.pageHeading {
+  margin-bottom: 28px;
+}
+
+.pageHeading h1 {
+  color: #163b45;
+  font-size: 28px;
+  margin: 0 0 8px;
+}
+
+.pageHeading p,
+.sectionHeading p {
+  color: #718096;
+  font-size: 14px;
+  margin: 0;
+}
+
+.accountLayout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.sidebar,
+.contentPanel {
+  background: #ffffff;
+  border: 1px solid #e5eeee;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.sidebarProfile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 22px 18px;
+  border-bottom: 1px solid #e5eeee;
+}
+
+.avatar {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: #e5f5f4;
+  color: #087f8c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.sidebarProfile h3 {
+  color: #163b45;
+  font-size: 14px;
+  margin: 0 0 5px;
+}
+
+.sidebarProfile p {
+  color: #718096;
+  font-size: 12px;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.accountNavigation {
+  padding: 12px;
+}
+
+.menuItem {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 12px;
+  margin-bottom: 5px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #475569;
+  font-size: 14px;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.menuItem:hover {
+  background: #f0f9f8;
+  color: #087f8c;
+}
+
+.activeMenuItem {
+  background: #eaf6f5;
+  color: #087f8c;
+  font-weight: 600;
+}
+
+.menuArrow {
+  margin-left: auto;
+  font-size: 20px;
+}
+
+.contentPanel {
+  min-height: 380px;
+  padding: 28px;
+}
+
+.sectionHeading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.sectionHeading h2 {
+  color: #163b45;
+  font-size: 20px;
+  margin: 0 0 7px;
+}
+
+.detailsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.detailItem {
+  padding: 16px;
+  background: #f8fbfb;
+  border: 1px solid #edf2f2;
+  border-radius: 8px;
+}
+
+.detailItem label {
+  display: block;
+  color: #718096;
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.detailItem p {
+  color: #263f48;
+  font-size: 14px;
+  font-weight: 500;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.countBadge,
+.defaultBadge {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 20px;
+  background: #eaf6f5;
+  color: #087f8c;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.itemList {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.accountItem {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px;
+  border: 1px solid #e5eeee;
+  border-radius: 9px;
+}
+
+.itemIcon {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eaf6f5;
+  border-radius: 50%;
+  font-size: 19px;
+  flex-shrink: 0;
+}
+
+.itemInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.itemInfo h3 {
+  color: #263f48;
+  font-size: 14px;
+  margin: 0 0 6px;
+}
+
+.itemInfo p {
+  color: #718096;
+  font-size: 12px;
+  line-height: 1.5;
+  margin: 0 0 7px;
+}
+
+.emptyState {
+  text-align: center;
+  padding: 55px 15px;
+}
+
+.emptyState div {
+  font-size: 38px;
+  margin-bottom: 14px;
+}
+
+.emptyState h3 {
+  color: #263f48;
+  font-size: 16px;
+  margin: 0 0 8px;
+}
+
+.emptyState p {
+  color: #718096;
+  font-size: 13px;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .accountPage {
+    padding: 28px 16px 40px;
+  }
+
+  .accountLayout {
+    grid-template-columns: 1fr;
+  }
+
+  .accountNavigation {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5px;
+  }
+
+  .menuItem {
+    margin: 0;
+    font-size: 12px;
+    gap: 7px;
+    padding: 12px 8px;
+  }
+
+  .menuArrow {
+    display: none;
+  }
+
+  .contentPanel {
+    padding: 20px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .detailsGrid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .sectionHeading {
+    align-items: flex-start;
+  }
+
+  .accountItem {
+    padding: 13px;
+  }
+}
+
+
+/* Personal Details - Edit */
+.editButton {
+  border: 1px solid #087f8c;
+  background: #ffffff;
+  color: #087f8c;
+  padding: 9px 18px;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.editButton:hover {
+  background: #eaf6f5;
+}
+
+.profileForm {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.formField {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.formField label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #344054;
+}
+
+.formField input,
+.formField select {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid #d0d5dd;
+  border-radius: 7px;
+  background: #ffffff;
+  color: #344054;
+  font-size: 14px;
+  outline: none;
+}
+
+.formField input:focus,
+.formField select:focus {
+  border-color: #087f8c;
+  box-shadow: 0 0 0 3px rgba(8, 127, 140, 0.1);
+}
+
+.readOnlyField {
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid #e4e7ec;
+  border-radius: 7px;
+  background: #f9fafb;
+  color: #475467;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.readOnlyNote {
+  color: #98a2b3;
+  font-size: 11px;
+}
+
+.formActions {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.cancelButton,
+.saveButton {
+  padding: 11px 20px;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cancelButton {
+  border: 1px solid #d0d5dd;
+  background: #ffffff;
+  color: #475467;
+}
+
+.saveButton {
+  border: 1px solid #087f8c;
+  background: #087f8c;
+  color: #ffffff;
+}
+
+.saveButton:hover {
+  background: #066c77;
+}
+
+/* Verification Status */
+.detailLabelRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.verifiedBadge,
+.unverifiedBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 9px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.verifiedBadge {
+  color: #16803c;
+  background: #e8f7ed;
+}
+
+.unverifiedBadge {
+  color: #b76e08;
+  background: #fff4df;
+}
+
+.verifyButton {
+  width: fit-content;
+  margin-top: 7px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #087f8c;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.verifyButton:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+  .profileForm {
+    grid-template-columns: 1fr;
+  }
+
+  .formActions {
+    grid-column: 1;
+  }
+}
+
+/* Family Members */
+.optionalText {
+  color: #98a2b3;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.memberActions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-left: auto;
+}
+
+.memberActionButton,
+.deleteMemberButton {
+  border: none;
+  background: transparent;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.memberActionButton {
+  color: #087f8c;
+}
+
+.deleteMemberButton {
+  color: #d92d20;
+}
+
+.memberActionButton:hover,
+.deleteMemberButton:hover {
+  text-decoration: underline;
+}
+
+.emptyFamilyState {
+  padding: 22px;
+  text-align: center;
+  border: 1px dashed #d0d5dd;
+  border-radius: 8px;
+}
+
+.emptyFamilyState p {
+  margin: 0 0 5px;
+  color: #344054;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.emptyFamilyState span {
+  color: #667085;
+  font-size: 13px;
+}
+
+@media (max-width: 640px) {
+  .memberActions {
+    width: 100%;
+    margin-left: 48px;
+  }
+}
+
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(16, 24, 40, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 1000;
+}
+
+.modalContent {
+  width: 100%;
+  max-width: 550px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 26px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.18);
+}
+
+.modalHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.modalHeader h3 {
+  margin: 0 0 5px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #1d2939;
+}
+
+.modalHeader p {
+  margin: 0;
+  color: #667085;
+  font-size: 13px;
+}
+
+.modalClose {
+  border: none;
+  background: transparent;
+  font-size: 28px;
+  line-height: 1;
+  color: #667085;
+  cursor: pointer;
+  padding: 0 4px;
+}
+
+.modalClose:hover {
+  color: #d92d20;
+}
+
+@media (max-width: 600px) {
+  .modalOverlay {
+    padding: 12px;
+  }
+
+  .modalContent {
+    padding: 20px;
+    max-height: 92vh;
+  }
+}
+
+/* My Addresses */
+
+.addressHeadingActions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.addressTitleRow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 7px;
+}
+
+.addressTitleRow h3 {
+  margin: 0;
+}
+
+.addressActions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-left: auto;
+}
+
+.defaultCheckbox {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #344054;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.defaultCheckbox input {
+  width: 16px;
+  height: 16px;
+  accent-color: #087f8c;
+  cursor: pointer;
+}
+
+@media (max-width: 640px) {
+  .addressHeadingActions {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+
+  .addressActions {
+    width: 100%;
+    margin-left: 56px;
+  }
+
+  .defaultCheckbox {
+    grid-column: 1;
+  }
+}
+
+/* Booking Tabs */
+.bookingTabs {
+  display: flex;
+  gap: 10px;
+  border-bottom: 1px solid #e5eeee;
+  margin-bottom: 22px;
+  overflow-x: auto;
+}
+
+.bookingTab {
+  border: none;
+  background: transparent;
+  padding: 12px 16px;
+  color: #667085;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+  border-bottom: 2px solid transparent;
+}
+
+.bookingTab span {
+  margin-left: 7px;
+  background: #f0f4f5;
+  padding: 2px 7px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.activeBookingTab {
+  color: #087f8c;
+  border-bottom-color: #087f8c;
+}
+
+/* Booking List */
+.bookingList {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.bookingCard {
+  border: 1px solid #e5eeee;
+  border-radius: 12px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.bookingCardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 20px;
+  border-bottom: 1px solid #edf1f2;
+}
+
+.bookingCardHeader h3 {
+  margin: 0 0 5px;
+  color: #263238;
+  font-size: 15px;
+}
+
+.bookingCardHeader p {
+  margin: 0;
+  color: #87949a;
+  font-size: 12px;
+}
+
+.bookingStatus {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.confirmedStatus {
+  color: #087f8c;
+  background: #e8f5f4;
+}
+
+.completedStatus {
+  color: #16804a;
+  background: #e9f7ef;
+}
+
+.cancelledStatus {
+  color: #c0392b;
+  background: #fff0ee;
+}
+
+.bookingCardBody {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.bookingInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.bookingInfo span {
+  color: #87949a;
+  font-size: 12px;
+}
+
+.bookingInfo strong {
+  color: #344054;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.bookingCardFooter {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 14px 20px;
+  border-top: 1px solid #edf1f2;
+}
+
+.viewBookingButton,
+.rescheduleButton,
+.cancelBookingButton {
+  padding: 9px 14px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.viewBookingButton {
+  border: 1px solid #087f8c;
+  color: #087f8c;
+  background: #fff;
+}
+
+.rescheduleButton {
+  border: 1px solid #087f8c;
+  color: #fff;
+  background: #087f8c;
+}
+
+.cancelBookingButton {
+  border: 1px solid #e5b7b2;
+  color: #c0392b;
+  background: #fff;
+}
+
+@media (max-width: 640px) {
+  .bookingCardBody {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 16px;
+  }
+
+  .bookingCardHeader {
+    padding: 16px;
+  }
+
+  .bookingCardFooter {
+    padding: 14px 16px;
+  }
+}
+
+
+/* Reschedule Modal */
+
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 35, 45, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 1000;
+}
+
+.rescheduleModal {
+  width: 100%;
+  max-width: 540px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: #fff;
+  border-radius: 14px;
+  padding: 28px;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.18);
+}
+
+.modalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.modalHeader h2 {
+  margin: 0 0 6px;
+  font-size: 22px;
+  color: #173b42;
+}
+
+.modalHeader p {
+  margin: 0;
+  color: #718096;
+  font-size: 14px;
+}
+
+.modalClose {
+  border: none;
+  background: transparent;
+  font-size: 28px;
+  color: #718096;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.rescheduleBookingInfo,
+.currentAppointment {
+  padding: 15px;
+  border-radius: 9px;
+  background: #f1f8f8;
+  margin-bottom: 16px;
+}
+
+.rescheduleBookingInfo {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.rescheduleBookingInfo span {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.rescheduleBookingInfo strong {
+  color: #087f8c;
+}
+
+.currentAppointment h3,
+.timeSlotSection h3 {
+  margin: 0 0 9px;
+  font-size: 15px;
+  color: #173b42;
+}
+
+.currentAppointment p {
+  margin: 0;
+  color: #52636b;
+  font-size: 14px;
+}
+
+.rescheduleForm {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin: 22px 0;
+}
+
+.rescheduleForm label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.rescheduleForm input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d5e1e4;
+  border-radius: 8px;
+  font: inherit;
+  color: #334155;
+}
+
+.timeSlotSection {
+  margin-bottom: 20px;
+}
+
+.timeSlotGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.timeSlot,
+.selectedTimeSlot {
+  padding: 10px 5px;
+  border: 1px solid #d5e1e4;
+  border-radius: 7px;
+  background: #fff;
+  color: #334155;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.selectedTimeSlot {
+  border-color: #087f8c;
+  background: #eaf6f5;
+  color: #087f8c;
+  font-weight: 600;
+}
+
+.rescheduleNote {
+  padding: 12px;
+  background: #f8fafc;
+  border-radius: 8px;
+  margin-bottom: 22px;
+}
+
+.rescheduleNote p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #64748b;
+}
+
+.modalActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.cancelModalButton,
+.confirmRescheduleButton {
+  padding: 11px 18px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cancelModalButton {
+  border: 1px solid #d5e1e4;
+  background: #fff;
+  color: #475569;
+}
+
+.confirmRescheduleButton {
+  border: none;
+  background: #087f8c;
+  color: #fff;
+}
+
+.confirmRescheduleButton:disabled {
+  background: #a8c5c8;
+  cursor: not-allowed;
+}
+
+@media (max-width: 480px) {
+  .rescheduleModal {
+    padding: 20px;
+  }
+
+  .timeSlotGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .modalActions {
+    flex-direction: column-reverse;
+  }
+
+  .modalActions button {
+    width: 100%;
+  }
+}
+
+
+.cancelWarning {
+  padding: 14px;
+  margin-bottom: 20px;
+  background: #fff5f5;
+  border: 1px solid #fed7d7;
+  border-radius: 8px;
+}
+
+.cancelWarning p {
+  margin: 0;
+  color: #b42318;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.rescheduleForm select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d5e1e4;
+  border-radius: 8px;
+  font: inherit;
+  color: #334155;
+  background: #fff;
+}
+
+.confirmCancelButton {
+  padding: 11px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #dc3545;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.confirmCancelButton:hover {
+  background: #bd2635;
+}
+
+.bookingPolicyNote {
+  margin: 12px 0 0;
+  padding: 10px 12px;
+  background: #f8fafc;
+  border-radius: 7px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.reportUnavailable {
+  color: #718096;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+
+.otpVerificationSection {
+  margin: 24px 0;
+}
+
+.otpVerificationSection label {
+  display: block;
+  margin-bottom: 12px;
+  color: #334155;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.otpInputGroup {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.otpInputGroup input {
+  width: 48px;
+  height: 52px;
+  border: 1px solid #d5e1e4;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 600;
+  color: #173b42;
+  outline: none;
+}
+
+.otpInputGroup input:focus {
+  border-color: #087f8c;
+  box-shadow: 0 0 0 3px rgba(8, 127, 140, 0.12);
+}
+
+@media (max-width: 400px) {
+  .otpInputGroup {
+    gap: 6px;
+  }
+
+  .otpInputGroup input {
+    width: 42px;
+    height: 48px;
+  }
+}
+
+.otpError {
+  text-align: end;
+  color: #dc2626;
+  font-size: 13px;
+  margin: 8px 0;
+}
+
+.resendOtpSection {
+    margin: 12px 0;
+    text-align: center;
+}
+
+.resendOtpSection p {
+    color: #718096;
+    font-size: 13px;
+}
+
+.resendOtpSection button {
+    border: none;
+    background: none;
+    color: #087f8c;
+    font-weight: 600;
+    cursor: pointer;
+}
